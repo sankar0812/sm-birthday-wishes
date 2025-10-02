@@ -1,31 +1,9 @@
-// import { motion } from "framer-motion";
-// import Confetti from "react-confetti";
-
-// export default function FinalSurprise() {
-//   return (
-//     <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/40 text-center text-white">
-//       <Confetti />
-
-//       <motion.h1
-//         className="text-6xl font-extrabold mb-6"
-//         initial={{ scale: 0 }}
-//         animate={{ scale: 1 }}
-//         transition={{ type: "spring", stiffness: 120 }}
-//       >
-//         Forever Yours ❤️
-//       </motion.h1>
-
-//       <p className="text-lg opacity-80">You are my everything 🌹</p>
-//     </div>
-//   );
-// }
-
 import { motion } from "framer-motion";
 import Confetti from "react-confetti";
 
 export default function FinalSurprise() {
-  const myName = "YourName"; // Replace with your name
-  const loveName = "MyLove"; // Replace with your love's name
+  const myName = "Sankar"; // Replace with your name
+  const loveName = "Madhu"; // Replace with your love's name
 
   return (
     <div className="absolute inset-0 flex flex-col items-center justify-center bg-black/40 text-center text-white px-4">
